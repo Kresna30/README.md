@@ -1,13 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=130&amp;section=header" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:EC0025,50:2BC2B3,100:FFFFFF&amp;height=130&amp;section=header" alt="" width="100%" />
 
   <h1>Hi, I’m Kresna</h1>
   <p><strong>Frontend Developer · UI/UX Enthusiast</strong></p>
-  <p>I build web applications that make everyday tasks easier, from finding a café to work in to helping parents manage their children’s profiles.</p>
+  <p>Trust in what you have decided and done today.</p>
 
-  <a href="https://github.com/Kresna30"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.instagram.com/kresnaufals/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://medium.com/@kresnaufalpidjan"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&amp;logo=medium&amp;logoColor=white" alt="Medium" /></a>
+  <a href="https://github.com/Kresna30"><img src="https://img.shields.io/badge/GitHub-EC0025?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/kresnaufals/"><img src="https://img.shields.io/badge/Instagram-2BC2B3?style=flat-square&amp;logo=instagram&amp;logoColor=181717" alt="Instagram" /></a>
+  <a href="https://medium.com/@kresnaufalpidjan"><img src="https://img.shields.io/badge/Medium-FFFFFF?style=flat-square&amp;logo=medium&amp;logoColor=181717" alt="Medium" /></a>
 </div>
 
 ## Featured Projects
